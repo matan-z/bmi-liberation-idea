@@ -348,4 +348,4 @@ This is not a medical device or treatment. If you are struggling, please talk to
 
 CC0 1.0 (Public Domain). Copy, modify, and use freely. / 自由にコピー・改変・利用してください。
 
-Idea by anata.
+Idea by matan-z.
