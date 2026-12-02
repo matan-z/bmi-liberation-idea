@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+<title id="title">From rumination to awareness</title><desc id="desc">A seated person observes tangled thoughts reflected in a quiet circle, while a small abstract AI signal remains at the edge. A conceptual illustration, not a depiction of a working device.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f9f3e8"/><stop offset="1" stop-color="#e1eee8"/></linearGradient><radialGradient id="glow"><stop stop-color="#ffffff" stop-opacity=".94"/><stop offset="1" stop-color="#d3e6dc" stop-opacity=".15"/></radialGradient></defs>
+<rect width="1200" height="480" rx="24" fill="url(#bg)"/>
+<circle cx="600" cy="210" r="174" fill="url(#glow)" stroke="#69968b" stroke-width="2" stroke-opacity=".55"/>
+<circle cx="600" cy="210" r="154" fill="none" stroke="#69968b" stroke-opacity=".26" stroke-dasharray="3 10"/>
+<path d="M0 372 Q175 312 340 368 T670 365 T1000 362 T1200 350 V480 H0Z" fill="#b8d3c6" opacity=".36"/>
+<path d="M0 414 Q180 365 355 403 T710 400 T1200 395 V480 H0Z" fill="#8fb6a5" opacity=".28"/>
+<g fill="none" stroke="#9d7468" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".85"><path d="M116 204 C54 122 219 81 269 162 S151 293 122 174 S292 96 275 217 S68 269 144 125 S307 201 209 261 S61 185 168 158 S239 218 175 220"/><path d="M301 208 C337 200 365 210 391 219" stroke-dasharray="2 12" stroke-width="3"/></g>
+<g stroke="#406e68" fill="none" stroke-width="3" stroke-linecap="round"><path d="M800 220 Q858 220 891 220" stroke-dasharray="2 12"/><circle cx="982" cy="220" r="68" stroke-opacity=".55"/><circle cx="982" cy="220" r="53" stroke-opacity=".24"/><path d="M945 220 H958 L967 203 L978 240 L991 194 L1002 232 L1010 220 H1021"/><circle cx="982" cy="152" r="5" fill="#406e68"/></g>
+<g fill="#3b625d"><circle cx="600" cy="162" r="34"/><path d="M566 209 Q600 189 634 209 Q653 239 655 281 L678 318 Q693 332 679 345 Q664 358 644 345 L614 316 Q600 309 586 316 L556 345 Q536 358 521 345 Q507 332 522 318 L545 281 Q547 239 566 209Z"/><path d="M561 303 Q510 288 479 324 Q461 348 495 365 Q531 381 600 365 Q669 381 705 365 Q739 348 721 324 Q690 288 639 303 L600 337Z"/></g>
+<path d="M563 253 Q575 273 600 280 Q625 273 637 253" fill="none" stroke="#cbe3d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M600 264 Q584 248 600 236 Q616 248 600 264Z" fill="#e8b67b"/>
+<ellipse cx="600" cy="389" rx="153" ry="9" fill="#3b625d" opacity=".15"/>
+<g fill="#4c6860" font-family="system-ui, sans-serif" font-size="17" text-anchor="middle" letter-spacing="2"><text x="183" y="320">THOUGHTS</text><text x="600" y="425">AWARENESS</text><text x="982" y="320">QUIET SUPPORT</text></g>
+</svg>
