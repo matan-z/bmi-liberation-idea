@@ -1,17 +1,181 @@
-# 心が自分自身に気づくためのAI / AI to Help the Mind Notice Itself
+# AI to Help the Mind Notice Itself / 心が自分自身に気づくためのAI
 
-**AI × BMI × 瞑想 ― 一人の実践者から、未来の研究者へ**  
-*AI × BMI × Meditation — An open invitation from a meditation practitioner*
+**AI × BMI × Meditation — An open invitation from a meditation practitioner**  
+*AI × BMI × 瞑想 ― 一人の実践者から、未来の研究者へ*
 
-[日本語](#日本語) | [English](#english) | [瞑想の地図 / Meditation maps (Japanese)](docs/meditation-maps-ja.md)
+[English](#english) | [日本語](#日本語) | [Meditation maps (Japanese) / 瞑想の地図](docs/meditation-maps-ja.md)
 
-> これは完成した製品でも、効果が実証された技術でもありません。まだ瞑想の途上にある一人の人間が、研究者や技術者に託したい未来のビジョンです。
->
 > This is neither a finished product nor a scientifically validated intervention. It is a vision for future research, offered by someone who is still learning to meditate.
+>
+> これは完成した製品でも、効果が実証された技術でもありません。まだ瞑想の途上にある一人の人間が、研究者や技術者に託したい未来のビジョンです。
 
 ![Concept illustration: thoughts, awareness and quiet technological support](assets/awareness-vision.svg)
 
 *Concept illustration / 構想を表すイラスト（実在する装置ではありません）*
+
+# English
+
+## 1. Why I am writing this
+
+I am neither a neuroscientist nor a BMI researcher. I am also far from being an accomplished meditator. I am still learning. Even while sitting in meditation, I sometimes become absorbed in memories of the past or worries about the future without noticing what my mind is doing.
+
+An experienced practitioner might see no need for technological assistance, or might regard it as an obstacle to practice. Those views deserve to be heard. Yet precisely because I still struggle to observe my own mind, I sometimes wish that a technology like this existed.
+
+Could AI and brain–machine interfaces (BMIs) develop not only to expand human capabilities, but also to help people observe their own minds and find greater freedom from suffering and attachment?
+
+I offer this question to researchers, engineers and meditation teachers. I do not claim to have the technical solution, or even to know whether this vision can be realized. I welcome criticism, including arguments that technology may not be helpful at all.
+
+## 2. From capturing attention to supporting awareness
+
+Notifications and advertising often draw our attention outward. I wonder whether technology could serve the opposite purpose. When a person becomes caught in a repetitive negative thought, an optional, gentle cue might help them notice what is happening. The goal is not to suppress thoughts or manipulate emotions, but to support the person's own awareness.
+
+```mermaid
+flowchart LR
+    A[Repetitive negative thinking] --> B[Self-report or future sensing]
+    B --> C[Optional gentle cue]
+    C --> D[Personal awareness]
+    D --> E[Observe or return to daily life]
+    B -. Uncertain .-> F[No cue]
+```
+
+*Figure 1. A hypothetical use case, not a validated method of detecting rumination.*
+
+An initial research question is whether such assistance could reduce self-reported rumination or difficulty disengaging from it. Beyond that lies the longer-term question of whether technology can support deeper contemplative practice.
+
+## 3. Two pillars of research
+
+| | AI × BMI | AI as a meditation companion |
+| --- | --- | --- |
+| Inputs | Physiological signals, such as EEG, and self-report | Conversation and practice journals |
+| Proposed role | Explore cues that could support awareness | Reflection, record keeping, access to sources and human teachers |
+| Current status | Detecting everyday rumination and supporting deep meditation remain experimental | Journaling and learning assistance can be explored now; advanced guidance is unvalidated |
+
+```mermaid
+flowchart TD
+    P[Personal experience] --> A[Self-report and journal]
+    P -. Voluntary research .-> B[EEG and future BMI]
+    A --> C[AI clarification and organization]
+    B -. Supplementary data .-> C
+    C --> D[Personal observation]
+    C --> E[Human meditation teacher]
+    C --> F[Clinical support when needed]
+```
+
+*Figure 2. Two complementary research directions, centered on the person's experience and choices.*
+
+### Pillar 1 — Brain sensing
+
+EEG and functional magnetic resonance imaging (fMRI) research has explored signals associated with rumination and shifts in attention. This is not the same as reliably identifying everyday rumination. The ability of implanted BMIs to decode attempted speech or movement does not establish the ability to read spontaneous thoughts.
+
+I hope researchers will investigate whether voluntary sensing can help people notice their mental states. Adaptive sound feedback is another possible research question. Neither binaural beats nor Hemi-Sync has been established as a reliable means of deepening meditation.
+
+### Pillar 2 — A meditation companion
+
+Human teachers are not always available. Could AI help organize practice records, support reflection, and connect practitioners to relevant sources or qualified teachers?
+
+Theravada calm (samatha) and insight (vipassana), Yoga and other traditions offer different approaches. Canonical texts, commentaries, modern teachers and scientific studies should be distinguished. Access concentration, nimitta and the sixteen insight knowledges in their familiar practical forms largely reflect commentarial and modern teaching traditions.
+
+AI should never replace a human teacher or certify spiritual attainment. Sometimes silence may be the most appropriate form of assistance.
+
+## 4. From everyday awareness to lifelong practice
+
+```mermaid
+flowchart TD
+    V[Long-term vision: self-awareness] --> A[Everyday life]
+    V --> B[Research on deeper practice]
+    V --> C[Support at the natural end of life]
+    A --> D[Awareness of rumination and attention]
+    B --> E[Records and human guidance]
+    C --> F[Chosen words, silence and dignity]
+```
+
+*Figure 3. Three contexts of possible support, not a prescribed path or a sequence leading to liberation.*
+
+- **Everyday life (original Stage 1):** support awareness of thoughts and attention, without requiring a religious goal.
+- **Deeper practice (part of original Stage 2):** explore how technology might assist those who voluntarily pursue a contemplative path, alongside human teachers.
+- **The natural end of life (part of original Stage 2):** respect the person's present wishes, beliefs and dignity, including their preference for chosen words, music or silence.
+
+This last context must never aim to cause or hasten death. Decisions about treatment and sedation belong to the person and their medical team. Liberation is not synonymous with death, and spiritual attainment is not a requirement for a dignified end of life.
+
+## 5. Contemplative traditions and scientific inquiry
+
+Theravada nibbana, Yogic kaivalya and mahasamadhi, and Tibetan Buddhist tukdam and phowa have distinct religious meanings. They should not be treated as identical phenomena or as evidence of scientifically verified consciousness after death.
+
+In the 2021 study by Lott and colleagues, no recognizable EEG activity was detected in the seven analyzed postmortem tukdam cases. The earliest measurement was 26 hours after death; the findings do not justify conclusions beyond the measurement conditions.
+
+My interest in these traditions is not a wish to make death a goal. It is a wish to understand the mind during life. I am not claiming that technology can produce liberation, but asking whether it might support people who choose to pursue it.
+
+## 6. Current evidence and future questions
+
+The following distinction draws on the research review dated December 2, 2026. It does not establish that the proposed vision is feasible.
+
+| Research | What it supports — and what it does not |
+| --- | --- |
+| [fMRI neurofeedback for rumination](https://pmc.ncbi.nlm.nih.gov/articles/PMC10238612/) | Laboratory intervention research, not everyday rumination detection |
+| [EEG neurofeedback during meditation](https://pmc.ncbi.nlm.nih.gov/articles/PMC7344173/) | Possible training of an EEG component, not proof of deep meditation |
+| [Single-practitioner jhana](https://pmc.ncbi.nlm.nih.gov/articles/PMC11770875/) and [cessation research](https://pmc.ncbi.nlm.nih.gov/articles/PMC10843092/) | Exploratory evidence, not generalizable attainment markers |
+| [EEG-adaptive auditory feedback (2025)](https://doi.org/10.3390/physiologia5040044) | Reported EEG changes, not proof of deeper meditation; consider conflicts of interest |
+| [LLM-based mindfulness support (2025)](https://doi.org/10.1145/3757619) and [MindfulAgents (2026)](https://doi.org/10.1145/3772318.3791817) | Short-term engagement and awareness outcomes, not liberation or advanced guidance |
+| [Tukdam EEG study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7876463/) | No recognizable EEG activity under the reported measurement conditions |
+
+A lack of established efficacy does not make a research question illegitimate. It does mean that anticipated benefits must be separated from established facts. If research shows that technological assistance is unnecessary or harmful, that result deserves equal respect.
+
+## 7. Principles for research
+
+- Protect autonomy, privacy, informed consent and the right to stop. Do not exploit brain signals or journals.
+- Respect attention. Prioritize self-awareness over time spent using a system. Make interventions voluntary.
+- Do not certify awakening, confuse religious claims with scientific findings, or replace qualified human teachers.
+- Study adverse effects as well as potential benefits. Distress, insomnia or impaired functioning warrant pausing intensive practice and connecting with qualified human support; imminent danger warrants emergency care.
+- Respect dignity and present preferences at the natural end of life. Never hasten death, make medical decisions or impose beliefs.
+
+Meditation can involve adverse experiences. Research such as [Goldberg et al. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8636531/) and [Lindahl et al. (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5443484/) should inform safety evaluation without overgeneralizing their findings.
+
+## 8. An invitation to researchers, engineers and teachers
+
+I do not have the expertise or facilities to carry out this research myself. That is why I wish to share this question with people who have different forms of expertise.
+
+If the idea interests you, consider giving the following prompts to an AI in the context of your own work. Please share resulting hypotheses, criticisms or proposed studies through an Issue. AI-generated answers are not scientific evidence.
+
+### Prompt A — AI × BMI
+
+```text
+You are an expert in neuroscience, BMI, AI, ethics and contemplative science.
+This is a long-term vision from a meditation practitioner who is still learning, not a product specification.
+
+Question: Could AI and brain or physiological sensing safely support a person's awareness of rumination and shifts in attention? Could future research extend such support to recording or understanding deeper practice?
+
+1. Distinguish established evidence, experimental technology and speculative hypotheses.
+2. Separate rumination, attention and contemplative states; use self-report as a reference and examine uncertainty and individual differences.
+3. Propose research comparing sensor-free journaling and dialogue with the addition of EEG or future BMI.
+4. Evaluate adaptive sound feedback, counterevidence, false alerts, dependence, privacy, burden and safety.
+5. Examine the limits of research on deep meditation and tukdam without certifying spiritual attainment.
+6. Propose collaborative research questions and conditions for rejecting the hypotheses rather than rushing to implementation.
+
+Prioritize consent and the right to stop. Exclude medical decisions and any attempt to cause or hasten death. Cite primary sources, unfavorable evidence and non-technological alternatives.
+```
+
+### Prompt B — AI as a meditation companion
+
+```text
+You are an expert in contemplative traditions, meditation teaching, AI design, clinical psychology and ethics.
+This is a research invitation from a practitioner who is still learning, not a proposal to replace human teachers.
+
+Question: How far could AI support everyday awareness, meditation journaling, preparation for conversations with teachers, and research on deeper practice?
+
+1. Separate journaling, learning and reflection from advanced guidance; evaluate current evidence.
+2. Distinguish scriptures, commentaries, modern teachers and science; respect differences between Theravada, Yoga, Tibetan Buddhism and Zen.
+3. Explore voluntary practice interviews and records without leading questions or excessive intervention.
+4. Never certify attainment or reconstruct initiation-only techniques; refer to human teachers or clinicians when appropriate.
+5. Evaluate safety through distress, functioning, sleep and duration, as well as AI dependence and false authority.
+6. At the natural end of life, respect the person's current wishes for chosen words or silence; exclude medical decisions or anything intended to hasten death.
+7. Propose comparisons with non-AI support, outcome measures and possible future integration with brain sensing.
+
+Cite primary sources. Include objections, limitations and circumstances in which no technological assistance is preferable.
+```
+
+Corrections, research proposals and disagreements are welcome. If this question becomes the starting point for someone else's research, I will consider the writing worthwhile.
+
+---
 
 # 日本語
 
@@ -177,170 +341,6 @@ flowchart TD
 ```
 
 専門家による訂正、研究の提案、反対意見を歓迎します。もしこの問いが誰かの研究のきっかけになれば、それだけでもこの文章を書いた意味があると思います。
-
----
-
-# English
-
-## 1. Why I am writing this
-
-I am neither a neuroscientist nor a BMI researcher. I am also far from being an accomplished meditator. I am still learning. Even while sitting in meditation, I sometimes become absorbed in memories of the past or worries about the future without noticing what my mind is doing.
-
-An experienced practitioner might see no need for technological assistance, or might regard it as an obstacle to practice. Those views deserve to be heard. Yet precisely because I still struggle to observe my own mind, I sometimes wish that a technology like this existed.
-
-Could AI and brain–machine interfaces (BMIs) develop not only to expand human capabilities, but also to help people observe their own minds and find greater freedom from suffering and attachment?
-
-I offer this question to researchers, engineers and meditation teachers. I do not claim to have the technical solution, or even to know whether this vision can be realized. I welcome criticism, including arguments that technology may not be helpful at all.
-
-## 2. From capturing attention to supporting awareness
-
-Notifications and advertising often draw our attention outward. I wonder whether technology could serve the opposite purpose. When a person becomes caught in a repetitive negative thought, an optional, gentle cue might help them notice what is happening. The goal is not to suppress thoughts or manipulate emotions, but to support the person's own awareness.
-
-```mermaid
-flowchart LR
-    A[Repetitive negative thinking] --> B[Self-report or future sensing]
-    B --> C[Optional gentle cue]
-    C --> D[Personal awareness]
-    D --> E[Observe or return to daily life]
-    B -. Uncertain .-> F[No cue]
-```
-
-*Figure 1. A hypothetical use case, not a validated method of detecting rumination.*
-
-An initial research question is whether such assistance could reduce self-reported rumination or difficulty disengaging from it. Beyond that lies the longer-term question of whether technology can support deeper contemplative practice.
-
-## 3. Two pillars of research
-
-| | AI × BMI | AI as a meditation companion |
-| --- | --- | --- |
-| Inputs | Physiological signals, such as EEG, and self-report | Conversation and practice journals |
-| Proposed role | Explore cues that could support awareness | Reflection, record keeping, access to sources and human teachers |
-| Current status | Detecting everyday rumination and supporting deep meditation remain experimental | Journaling and learning assistance can be explored now; advanced guidance is unvalidated |
-
-```mermaid
-flowchart TD
-    P[Personal experience] --> A[Self-report and journal]
-    P -. Voluntary research .-> B[EEG and future BMI]
-    A --> C[AI clarification and organization]
-    B -. Supplementary data .-> C
-    C --> D[Personal observation]
-    C --> E[Human meditation teacher]
-    C --> F[Clinical support when needed]
-```
-
-*Figure 2. Two complementary research directions, centered on the person's experience and choices.*
-
-### Pillar 1 — Brain sensing
-
-EEG and functional magnetic resonance imaging (fMRI) research has explored signals associated with rumination and shifts in attention. This is not the same as reliably identifying everyday rumination. The ability of implanted BMIs to decode attempted speech or movement does not establish the ability to read spontaneous thoughts.
-
-I hope researchers will investigate whether voluntary sensing can help people notice their mental states. Adaptive sound feedback is another possible research question. Neither binaural beats nor Hemi-Sync has been established as a reliable means of deepening meditation.
-
-### Pillar 2 — A meditation companion
-
-Human teachers are not always available. Could AI help organize practice records, support reflection, and connect practitioners to relevant sources or qualified teachers?
-
-Theravada calm (samatha) and insight (vipassana), Yoga and other traditions offer different approaches. Canonical texts, commentaries, modern teachers and scientific studies should be distinguished. Access concentration, nimitta and the sixteen insight knowledges in their familiar practical forms largely reflect commentarial and modern teaching traditions.
-
-AI should never replace a human teacher or certify spiritual attainment. Sometimes silence may be the most appropriate form of assistance.
-
-## 4. From everyday awareness to lifelong practice
-
-```mermaid
-flowchart TD
-    V[Long-term vision: self-awareness] --> A[Everyday life]
-    V --> B[Research on deeper practice]
-    V --> C[Support at the natural end of life]
-    A --> D[Awareness of rumination and attention]
-    B --> E[Records and human guidance]
-    C --> F[Chosen words, silence and dignity]
-```
-
-*Figure 3. Three contexts of possible support, not a prescribed path or a sequence leading to liberation.*
-
-- **Everyday life (original Stage 1):** support awareness of thoughts and attention, without requiring a religious goal.
-- **Deeper practice (part of original Stage 2):** explore how technology might assist those who voluntarily pursue a contemplative path, alongside human teachers.
-- **The natural end of life (part of original Stage 2):** respect the person's present wishes, beliefs and dignity, including their preference for chosen words, music or silence.
-
-This last context must never aim to cause or hasten death. Decisions about treatment and sedation belong to the person and their medical team. Liberation is not synonymous with death, and spiritual attainment is not a requirement for a dignified end of life.
-
-## 5. Contemplative traditions and scientific inquiry
-
-Theravada nibbana, Yogic kaivalya and mahasamadhi, and Tibetan Buddhist tukdam and phowa have distinct religious meanings. They should not be treated as identical phenomena or as evidence of scientifically verified consciousness after death.
-
-In the 2021 study by Lott and colleagues, no recognizable EEG activity was detected in the seven analyzed postmortem tukdam cases. The earliest measurement was 26 hours after death; the findings do not justify conclusions beyond the measurement conditions.
-
-My interest in these traditions is not a wish to make death a goal. It is a wish to understand the mind during life. I am not claiming that technology can produce liberation, but asking whether it might support people who choose to pursue it.
-
-## 6. Current evidence and future questions
-
-The following distinction draws on the research review dated December 2, 2026. It does not establish that the proposed vision is feasible.
-
-| Research | What it supports — and what it does not |
-| --- | --- |
-| [fMRI neurofeedback for rumination](https://pmc.ncbi.nlm.nih.gov/articles/PMC10238612/) | Laboratory intervention research, not everyday rumination detection |
-| [EEG neurofeedback during meditation](https://pmc.ncbi.nlm.nih.gov/articles/PMC7344173/) | Possible training of an EEG component, not proof of deep meditation |
-| [Single-practitioner jhana](https://pmc.ncbi.nlm.nih.gov/articles/PMC11770875/) and [cessation research](https://pmc.ncbi.nlm.nih.gov/articles/PMC10843092/) | Exploratory evidence, not generalizable attainment markers |
-| [EEG-adaptive auditory feedback (2025)](https://doi.org/10.3390/physiologia5040044) | Reported EEG changes, not proof of deeper meditation; consider conflicts of interest |
-| [LLM-based mindfulness support (2025)](https://doi.org/10.1145/3757619) and [MindfulAgents (2026)](https://doi.org/10.1145/3772318.3791817) | Short-term engagement and awareness outcomes, not liberation or advanced guidance |
-| [Tukdam EEG study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7876463/) | No recognizable EEG activity under the reported measurement conditions |
-
-A lack of established efficacy does not make a research question illegitimate. It does mean that anticipated benefits must be separated from established facts. If research shows that technological assistance is unnecessary or harmful, that result deserves equal respect.
-
-## 7. Principles for research
-
-- Protect autonomy, privacy, informed consent and the right to stop. Do not exploit brain signals or journals.
-- Respect attention. Prioritize self-awareness over time spent using a system. Make interventions voluntary.
-- Do not certify awakening, confuse religious claims with scientific findings, or replace qualified human teachers.
-- Study adverse effects as well as potential benefits. Distress, insomnia or impaired functioning warrant pausing intensive practice and connecting with qualified human support; imminent danger warrants emergency care.
-- Respect dignity and present preferences at the natural end of life. Never hasten death, make medical decisions or impose beliefs.
-
-Meditation can involve adverse experiences. Research such as [Goldberg et al. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8636531/) and [Lindahl et al. (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5443484/) should inform safety evaluation without overgeneralizing their findings.
-
-## 8. An invitation to researchers, engineers and teachers
-
-I do not have the expertise or facilities to carry out this research myself. That is why I wish to share this question with people who have different forms of expertise.
-
-If the idea interests you, consider giving the following prompts to an AI in the context of your own work. Please share resulting hypotheses, criticisms or proposed studies through an Issue. AI-generated answers are not scientific evidence.
-
-### Prompt A — AI × BMI
-
-```text
-You are an expert in neuroscience, BMI, AI, ethics and contemplative science.
-This is a long-term vision from a meditation practitioner who is still learning, not a product specification.
-
-Question: Could AI and brain or physiological sensing safely support a person's awareness of rumination and shifts in attention? Could future research extend such support to recording or understanding deeper practice?
-
-1. Distinguish established evidence, experimental technology and speculative hypotheses.
-2. Separate rumination, attention and contemplative states; use self-report as a reference and examine uncertainty and individual differences.
-3. Propose research comparing sensor-free journaling and dialogue with the addition of EEG or future BMI.
-4. Evaluate adaptive sound feedback, counterevidence, false alerts, dependence, privacy, burden and safety.
-5. Examine the limits of research on deep meditation and tukdam without certifying spiritual attainment.
-6. Propose collaborative research questions and conditions for rejecting the hypotheses rather than rushing to implementation.
-
-Prioritize consent and the right to stop. Exclude medical decisions and any attempt to cause or hasten death. Cite primary sources, unfavorable evidence and non-technological alternatives.
-```
-
-### Prompt B — AI as a meditation companion
-
-```text
-You are an expert in contemplative traditions, meditation teaching, AI design, clinical psychology and ethics.
-This is a research invitation from a practitioner who is still learning, not a proposal to replace human teachers.
-
-Question: How far could AI support everyday awareness, meditation journaling, preparation for conversations with teachers, and research on deeper practice?
-
-1. Separate journaling, learning and reflection from advanced guidance; evaluate current evidence.
-2. Distinguish scriptures, commentaries, modern teachers and science; respect differences between Theravada, Yoga, Tibetan Buddhism and Zen.
-3. Explore voluntary practice interviews and records without leading questions or excessive intervention.
-4. Never certify attainment or reconstruct initiation-only techniques; refer to human teachers or clinicians when appropriate.
-5. Evaluate safety through distress, functioning, sleep and duration, as well as AI dependence and false authority.
-6. At the natural end of life, respect the person's current wishes for chosen words or silence; exclude medical decisions or anything intended to hasten death.
-7. Propose comparisons with non-AI support, outcome measures and possible future integration with brain sensing.
-
-Cite primary sources. Include objections, limitations and circumstances in which no technological assistance is preferable.
-```
-
-Corrections, research proposals and disagreements are welcome. If this question becomes the starting point for someone else's research, I will consider the writing worthwhile.
 
 ---
 
