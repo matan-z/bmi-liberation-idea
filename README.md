@@ -91,9 +91,9 @@ flowchart TD
 
 *Figure 3. Three contexts of possible support, not a prescribed path or a sequence leading to liberation.*
 
-- **Everyday life (original Stage 1):** support awareness of thoughts and attention, without requiring a religious goal.
-- **Deeper practice (part of original Stage 2):** explore how technology might assist those who voluntarily pursue a contemplative path, alongside human teachers.
-- **The natural end of life (part of original Stage 2):** respect the person's present wishes, beliefs and dignity, including their preference for chosen words, music or silence.
+- **Everyday life:** support awareness of thoughts and attention, without requiring a religious goal.
+- **Deeper practice:** explore how technology might assist those who voluntarily pursue a contemplative path, alongside human teachers.
+- **The natural end of life:** respect the person's present wishes, beliefs and dignity, including their preference for chosen words, music or silence.
 
 This last context must never aim to cause or hasten death. Decisions about treatment and sedation belong to the person and their medical team. Liberation is not synonymous with death, and spiritual attainment is not a requirement for a dignified end of life.
 
@@ -107,7 +107,7 @@ My interest in these traditions is not a wish to make death a goal. It is a wish
 
 ## 6. Current evidence and future questions
 
-The following distinction draws on the research review dated December 2, 2026. It does not establish that the proposed vision is feasible.
+The following distinction draws on the [research notes](docs/meditation-maps-ja.md) (Japanese) and the sources linked below. It does not establish that the proposed vision is feasible.
 
 | Research | What it supports — and what it does not |
 | --- | --- |
@@ -257,9 +257,9 @@ flowchart TD
 
 *図3：三つの利用場面。必ず進むべき段階や、解脱へ至る手順を意味するものではありません。*
 
-- **日常生活（元のステージ1）**：宗教的な目的を持たない人も含め、自分の思考や注意の状態に気づくための支援。
-- **深い実践（元のステージ2）**：解脱を志す人の実践を、人間の師と連携しながら技術がどこまで支えられるかという研究課題。
-- **人生の最終段階（元のステージ2の一部）**：自然に訪れる最期に、本人の意思や信仰を尊重し、穏やかに過ごせるよう補助する可能性。
+- **日常生活**：宗教的な目的を持たない人も含め、自分の思考や注意の状態に気づくための支援。
+- **深い実践**：解脱を志す人の実践を、人間の師と連携しながら技術がどこまで支えられるかという研究課題。
+- **人生の最終段階**：自然に訪れる最期に、本人の意思や信仰を尊重し、穏やかに過ごせるよう補助する可能性。
 
 最後の場面については、本人が望む念仏や教え、音楽、あるいは沈黙を選べるようにすることを想定します。希望はいつでも変えられます。死を引き起こしたり早めたりすることは目的とせず、治療や鎮静の判断は本人と医療チームに委ねます。解脱と死は同じものではありません。瞑想をしていることも、特定の宗教的な境地に達することも、よい最期の条件ではありません。
 
@@ -273,7 +273,7 @@ flowchart TD
 
 ## 6. 現在の科学と、未来への問い
 
-以下は2026年12月2日付の調査報告を踏まえた整理です。現時点の知見と、今後検証してほしい仮説を分けています。
+以下は[調査ノート](docs/meditation-maps-ja.md)と、表中の出典を踏まえた整理です。現時点の知見と、今後検証してほしい仮説を分けています。
 
 | 研究・資料 | 現時点で言える範囲 |
 | --- | --- |
