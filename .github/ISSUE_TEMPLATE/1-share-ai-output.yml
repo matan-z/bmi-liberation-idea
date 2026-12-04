@@ -1,0 +1,52 @@
+name: Share your AI's output
+description: You gave Prompt A or B to your AI. Share what came out, good or bad. / プロンプトA・Bを試した結果の共有（日本語でもどうぞ）
+title: "[AI output] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying the prompts. Honest results are the most useful, including answers that say the idea will not work.
+        日本語での投稿も歓迎です。
+  - type: dropdown
+    id: prompt
+    attributes:
+      label: Which prompt did you use?
+      options:
+        - Prompt A (AI × BMI)
+        - Prompt B (AI coaching)
+        - Both
+        - A modified version (please describe below)
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Which AI or model?
+      placeholder: e.g. Claude, ChatGPT, Gemini, a local model
+  - type: textarea
+    id: context
+    attributes:
+      label: Your context (optional)
+      description: What did you bring to the conversation? For example your field, research, code or meditation background. This helps others judge the output.
+  - type: textarea
+    id: output
+    attributes:
+      label: The output
+      description: Paste the answer, or a link to it. Long answers can go in a collapsed block or a gist.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: assessment
+    attributes:
+      label: What was useful, and what looked wrong?
+      description: Claims you could check, mistakes you noticed, ideas worth testing.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before posting
+      options:
+        - label: I removed personal, health or brain data that I do not want to be public.
+          required: true
+        - label: I agree that my contribution is shared under CC0 1.0, like the rest of this repository.
+          required: true

@@ -1,0 +1,81 @@
+name: Correction from a teacher or scholar
+description: Corrections to the meditation maps, the coach's rules or the referral rules. / 瞑想指導者・研究者からの訂正
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Corrections from meditation teachers, scholars of the traditions and clinicians are especially welcome.
+        Please say which lineage or perspective you speak from, so that the coach can keep traditions separate.
+        日本語での投稿も歓迎です。
+  - type: input
+    id: lineage
+    attributes:
+      label: Tradition or lineage
+      placeholder: e.g. Mahasi, Goenka, Thai Forest, Pa-Auk, SRF, Zen, clinical psychology
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your perspective
+      options:
+        - Meditation teacher
+        - Experienced practitioner
+        - Scholar of the tradition
+        - Clinician or psychologist
+        - Researcher
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Which part needs correcting?
+      multiple: true
+      options:
+        - The maps the coach follows (samatha, vipassana, Yoga, ethics, end of life)
+        - How the coach behaves
+        - Referral rules (emergency, clinician, teacher, never)
+        - Prompts A or B
+        - Traditions that point the way
+        - Research notes (docs/meditation-maps-ja.md)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What the page says now
+      description: Quote the sentence or table row.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction
+    validations:
+      required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Which layer is your source?
+      description: The project keeps these layers apart.
+      multiple: true
+      options:
+        - Scripture
+        - Commentary
+        - Modern teacher
+        - Research
+        - Personal teaching or practice experience
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources (if any)
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before posting
+      options:
+        - label: I agree that my contribution is shared under CC0 1.0, like the rest of this repository.
+          required: true

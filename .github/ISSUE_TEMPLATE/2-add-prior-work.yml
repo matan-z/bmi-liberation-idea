@@ -1,0 +1,55 @@
+name: Add prior work we missed
+description: A paper, trial, dataset, open-source project or product that belongs in the evidence. / 見落としている先行研究・事例の追加
+title: "[Prior work] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Studies that argue **against** the idea are just as welcome as studies that support it.
+        日本語での投稿も歓迎です。
+  - type: input
+    id: reference
+    attributes:
+      label: Reference
+      description: Authors, year, title, journal or venue
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link (DOI, PubMed, arXiv, repository or official page)
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part does it belong to?
+      multiple: true
+      options:
+        - AI × BMI (EEG, neurofeedback, BMI, sound)
+        - AI coaching (LLMs, chatbots, digital mindfulness)
+        - Safety and adverse effects of meditation
+        - Meditation traditions and maps
+        - End of life
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: findings
+    attributes:
+      label: What did it do and what did it show?
+      description: Please include who took part and how many, the comparison or control, and the main result.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limitations or conflicts of interest
+      description: For example a single participant, no control group, a preprint, or authors linked to a company.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before posting
+      options:
+        - label: I agree that my contribution is shared under CC0 1.0, like the rest of this repository.
+          required: true
